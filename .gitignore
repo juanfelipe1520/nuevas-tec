@@ -174,3 +174,7 @@ poetry.toml
 pyrightconfig.json
 mi_entorno/
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+mi_entorno/
+__pycache__/
+*.pyc

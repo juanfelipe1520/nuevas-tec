@@ -1,0 +1,1001 @@
+id,Frutas,Cantidad,Precio
+1,Spinach - Spinach Leaf,1,$21.00
+2,"Mushroom - Porcini, Dry",7,$33.96
+3,Lemon Grass,11,$51.40
+4,Tomatoes - Orange,46,$5.46
+5,Pepper - Red Bell,87,$97.21
+6,Soup - Campbells Tomato Ravioli,22,$30.69
+7,Beer - Mcauslan Apricot,80,$98.71
+8,Chocolate - Unsweetened,29,$75.96
+9,"Rosemary - Primerba, Paste",42,$32.45
+10,Chicken - Bones,13,$56.94
+11,"Tea - Darjeeling, Azzura",72,$73.20
+12,Towel Dispenser,97,$57.86
+13,Fudge - Chocolate Fudge,91,$72.76
+14,"Trout - Hot Smkd, Dbl Fillet",1,$95.02
+15,Smoked Paprika,65,$25.30
+16,Flour - Whole Wheat,80,$2.13
+17,Grand Marnier,16,$11.78
+18,Cinnamon Buns Sticky,65,$84.11
+19,Gherkin,14,$99.49
+20,"Marsala - Sperone, Fine, D.o.c.",82,$28.96
+21,Corn - On The Cob,96,$88.73
+22,"Bread - Roll, Canadian Dinner",98,$92.36
+23,Onions Granulated,2,$57.30
+24,Tomatoes Tear Drop Yellow,77,$22.96
+25,Bread Country Roll,17,$7.00
+26,Lid Coffeecup 12oz D9542b,54,$46.96
+27,"Mushroom - Shitake, Dry",73,$20.50
+28,Apples - Spartan,10,$30.88
+29,Nescafe - Frothy French Vanilla,69,$14.45
+30,"Peas - Pigeon, Dry",79,$45.66
+31,Soup - Base Broth Chix,95,$89.32
+32,"Bread - Roll, Soft White Round",2,$23.05
+33,Nantucket - 518ml,13,$73.36
+34,Cookie Dough - Oatmeal Rasin,88,$3.81
+35,Wine - Tribal Sauvignon,51,$3.96
+36,Beef Dry Aged Tenderloin Aaa,22,$5.42
+37,"Pasta - Cappellini, Dry",56,$79.43
+38,Turkey Leg With Drum And Thigh,7,$19.20
+39,Bread - Hamburger Buns,16,$64.02
+40,Tea - Herbal Orange Spice,26,$79.77
+41,Pears - Bartlett,20,$46.15
+42,Wine - Lou Black Shiraz,79,$98.46
+43,Flax Seed,24,$27.17
+44,Apples - Sliced / Wedge,24,$91.19
+45,Chervil - Fresh,93,$18.03
+46,Goat - Whole Cut,96,$64.10
+47,Soup - Campbells Broccoli,30,$10.47
+48,"Wine - White, Riesling, Semi - Dry",95,$44.42
+49,Chocolate - Semi Sweet,47,$89.71
+50,Plaintain,100,$89.71
+51,Cheese - Brick With Onion,97,$96.80
+52,"Pasta - Canelloni, Single Serve",74,$61.58
+53,"Basil - Dry, Rubbed",41,$64.01
+54,Tilapia - Fillets,38,$18.48
+55,Chives - Fresh,42,$42.23
+56,Dried Figs,74,$45.12
+57,"Sugar - Sweet N Low, Individual",5,$77.30
+58,Squid U5 - Thailand,54,$22.64
+59,Truffle - Peelings,27,$43.32
+60,Pur Value,20,$39.16
+61,"Bread - White, Sliced",11,$89.02
+62,Mustard - Dijon,77,$77.50
+63,"Chocolate - Pistoles, White",99,$40.06
+64,Carbonated Water - Peach,81,$93.94
+65,Lobster - Tail 6 Oz,46,$62.47
+66,Drambuie,66,$34.97
+67,Beans - Kidney White,45,$44.88
+68,"Flour - Bran, Red",52,$57.34
+69,Duck - Legs,1,$84.39
+70,"Nut - Pecan, Halves",83,$75.11
+71,Milk Powder,90,$56.49
+72,"Bread - Bagels, Mini",96,$30.23
+73,"Pork - Loin, Center Cut",24,$52.43
+74,"Vodka - Lemon, Absolut",75,$27.04
+75,Cookies - Assorted,92,$77.81
+76,"Wine - White, Pelee Island",30,$94.13
+77,"Pasta - Bauletti, Chicken White",59,$56.63
+78,"Tortillas - Flour, 8",30,$35.97
+79,Grouper - Fresh,37,$78.44
+80,Cakes Assorted,71,$7.53
+81,Dasheen,75,$7.98
+82,Thyme - Fresh,24,$14.52
+83,"Bread - Roll, Calabrese",74,$2.34
+84,"Fish - Atlantic Salmon, Cold",11,$98.14
+85,"Beef - Kindney, Whole",61,$96.44
+86,Samosa - Veg,1,$99.94
+87,Oyster - In Shell,29,$75.68
+88,Mini - Vol Au Vents,11,$16.29
+89,"Bread - Sticks, Thin, Plain",73,$80.30
+90,"Veal - Inside, Choice",98,$60.15
+91,Sugar - Invert,94,$80.50
+92,Mince Meat - Filling,49,$55.07
+93,Soup Campbells,51,$4.08
+94,Kohlrabi,67,$19.76
+95,"Chicken - Wings, Tip Off",42,$52.79
+96,"Beef - Tongue, Cooked",47,$35.99
+97,"Mushroom - Enoki, Dry",6,$82.70
+98,Cod - Black Whole Fillet,29,$95.41
+99,"Carrots - Mini, Stem On",10,$71.13
+100,Hersey Shakes,48,$62.33
+101,Icecream - Dibs,29,$41.83
+102,"Croissant, Raw - Mini",75,$25.96
+103,"Tray - Foam, Square 4 - S",11,$25.81
+104,Wine - German Riesling,24,$5.30
+105,Pie Filling - Apple,70,$79.26
+106,Kiwi Gold Zespri,91,$59.14
+107,Flour - Strong,80,$83.64
+108,"Doilies - 8, Paper",56,$99.09
+109,"Wine - White, Pinot Grigio",45,$19.90
+110,"Beets - Candy Cane, Organic",8,$38.37
+111,Pants Custom Dry Clean,69,$55.96
+112,Compound - Raspberry,15,$56.37
+113,Cheese - Goat,40,$11.79
+114,Apple - Northern Spy,36,$71.85
+115,Buffalo - Tenderloin,43,$4.99
+116,Coriander - Ground,55,$18.52
+117,"Club Soda - Schweppes, 355 Ml",49,$37.00
+118,Pears - Bosc,22,$89.27
+119,Chips Potato Salt Vinegar 43g,95,$79.66
+120,Sugar - Invert,62,$3.60
+121,Ecolab Digiclean Mild Fm,69,$63.97
+122,Pur Value,41,$52.82
+123,"Pepsi - Diet, 355 Ml",68,$98.89
+124,Bread - Frozen Basket Variety,82,$6.21
+125,Bread - Pain Au Liat X12,68,$5.12
+126,"Yogurt - Peach, 175 Gr",92,$97.35
+127,"Chicken - Thigh, Bone In",93,$78.92
+128,Appetizer - Southwestern,18,$0.02
+129,Wine - Chardonnay South,84,$25.80
+130,Cheese - Victor Et Berthold,51,$28.12
+131,"Pasta - Rotini, Dry",13,$84.50
+132,Beans - Fava Fresh,15,$72.46
+133,"Cheese - Brie,danish",40,$82.98
+134,The Pop Shoppe - Cream Soda,77,$90.57
+135,Petite Baguette,1,$41.03
+136,Cheese - Cheddar With Claret,18,$21.72
+137,Sage Derby,82,$41.42
+138,Container - Clear 32 Oz,4,$12.12
+139,Appetizer - Tarragon Chicken,97,$45.55
+140,Syrup - Monin - Granny Smith,68,$31.86
+141,Grapes - Red,32,$81.57
+142,"Sole - Dover, Whole, Fresh",46,$56.66
+143,Transfer Sheets,77,$9.02
+144,Extract - Raspberry,57,$47.82
+145,Soup - Campbells Asian Noodle,99,$22.50
+146,Tomatoes,77,$15.81
+147,Veal - Osso Bucco,45,$86.15
+148,"Cheese - Mozzarella, Shredded",27,$78.53
+149,Pike - Frozen Fillet,87,$93.55
+150,Olives - Kalamata,63,$78.10
+151,Onions - Cooking,73,$91.46
+152,Bulgar,83,$72.56
+153,Basil - Pesto Sauce,34,$9.02
+154,Pepper - Green Thai,73,$86.46
+155,Shopper Bag - S - 4,85,$14.90
+156,Carbonated Water - Strawberry,94,$1.34
+157,Pants Custom Dry Clean,71,$44.58
+158,Nougat - Paste / Cream,44,$4.15
+159,"Soup - Knorr, Ministrone",41,$9.96
+160,Beef - Ground Lean Fresh,46,$53.53
+161,"Pasta - Canelloni, Single Serve",65,$54.60
+162,"Wine - Mas Chicet Rose, Vintage",5,$66.17
+163,Pimento - Canned,59,$48.60
+164,Wine - Masi Valpolocell,17,$19.63
+165,Dried Apple,87,$38.61
+166,Ham Black Forest,96,$51.12
+167,Rabbit - Saddles,21,$2.38
+168,Sugar - Icing,60,$71.30
+169,Cheese - Blue,66,$45.27
+170,Melon - Honey Dew,45,$47.65
+171,"Mushroom - Chantrelle, Fresh",71,$14.59
+172,Cheese - Roquefort Pappillon,69,$48.17
+173,"Tart Shells - Savory, 2",7,$14.38
+174,Scotch - Queen Anne,70,$12.02
+175,Sugar - Invert,60,$95.88
+176,"Capon - Breast, Double, Wing On",61,$26.89
+177,Beef - Sushi Flat Iron Steak,7,$4.33
+178,Wine - Cabernet Sauvignon,20,$70.00
+179,Goldschalger,49,$59.53
+180,Chef Hat 20cm,41,$31.30
+181,Ecolab - Ster Bac,20,$40.08
+182,Ice Cream - Strawberry,74,$96.76
+183,Wine - Guy Sage Touraine,47,$87.30
+184,Corn Meal,67,$95.33
+185,Beer - Guiness,85,$9.66
+186,Garbage Bags - Black,75,$33.91
+187,Chip - Potato Dill Pickle,86,$22.19
+188,Black Currants,93,$15.43
+189,Stainless Steel Cleaner Vision,93,$72.64
+190,Ice Cream - Vanilla,65,$25.01
+191,"Lid - Translucent, 3.5 And 6 Oz",16,$54.84
+192,Island Oasis - Ice Cream Mix,90,$43.52
+193,Fudge - Cream Fudge,29,$44.31
+194,"Wine - White, Pelee Island",81,$35.93
+195,Mcguinness - Blue Curacao,50,$57.49
+196,Everfresh Products,25,$73.12
+197,Cheese - Grie Des Champ,21,$62.52
+198,Sugar - Icing,42,$84.05
+199,Wine - Wyndham Estate Bin 777,47,$86.01
+200,"Salmon - Atlantic, Fresh, Whole",27,$12.74
+201,"Syrup - Golden, Lyles",39,$3.61
+202,Island Oasis - Sweet And Sour Mix,35,$89.61
+203,Fiddlehead - Frozen,94,$98.80
+204,Apple - Custard,37,$28.59
+205,Muffin Mix - Raisin Bran,69,$8.91
+206,Wine - Vovray Sec Domaine Huet,59,$10.80
+207,Higashimaru Usukuchi Soy,6,$15.49
+208,Pepper - Roasted Red,58,$32.52
+209,Curry Powder,48,$6.32
+210,Mince Meat - Filling,25,$74.26
+211,Ice Cream - Super Sandwich,74,$5.75
+212,"Beef - Bones, Cut - Up",86,$69.24
+213,Guava,7,$26.78
+214,Sambuca - Ramazzotti,22,$34.38
+215,Sauce - Plum,8,$34.71
+216,Muffin - Bran Ind Wrpd,82,$33.04
+217,"Chilli Paste, Ginger Garlic",42,$27.69
+218,Corn Syrup,51,$44.43
+219,Sandwich Wrap,51,$84.81
+220,"Chicken - White Meat, No Tender",38,$46.13
+221,Icecream - Dibs,24,$63.64
+222,Ham - Cooked Italian,77,$8.21
+223,Bread - Italian Roll With Herbs,78,$7.76
+224,Sachet,71,$21.38
+225,"Soup - Cream Of Broccoli, Dry",72,$67.29
+226,Wine - Magnotta - Cab Franc,35,$48.74
+227,"Syrup - Golden, Lyles",97,$88.24
+228,Sole - Iqf,49,$25.49
+229,Pasta - Angel Hair,61,$8.57
+230,Sobe - Green Tea,57,$28.10
+231,Mortadella,88,$99.52
+232,Corn - On The Cob,86,$82.14
+233,"Juice - Grape, White",4,$81.80
+234,Duck - Whole,25,$7.56
+235,Cheese - Pied De Vents,45,$30.03
+236,"Pasta - Detalini, White, Fresh",11,$79.37
+237,Beer - Rickards Red,99,$30.77
+238,Island Oasis - Banana Daiquiri,39,$98.59
+239,Guinea Fowl,80,$3.05
+240,Ketchup - Tomato,19,$47.51
+241,Flour - Teff,21,$9.19
+242,Vanilla Beans,5,$92.60
+243,Lobster - Cooked,97,$38.26
+244,Sage Ground Wiberg,99,$19.59
+245,Bread - French Stick,100,$5.09
+246,Flour - Chickpea,46,$31.40
+247,Appetizer - Chicken Satay,44,$76.17
+248,"Nut - Hazelnut, Whole",89,$41.45
+249,Pancetta,22,$42.10
+250,"Pesto - Primerba, Paste",15,$74.72
+251,"Tortillas - Flour, 8",45,$94.16
+252,"Juice - Apple, 341 Ml",26,$94.31
+253,Fenngreek Seed,29,$72.25
+254,Raspberries - Fresh,33,$70.11
+255,Pastry - Chocolate Marble Tea,98,$21.24
+256,Nantucket - Carrot Orange,24,$87.49
+257,Browning Caramel Glace,87,$60.75
+258,"Soup - Cream Of Broccoli, Dry",19,$20.06
+259,Hersey Shakes,18,$25.01
+260,Wine - Two Oceans Cabernet,92,$24.98
+261,Lid - 3oz Med Rec,57,$84.79
+262,Pie Shell - 9,2,$84.47
+263,Wine - Rosso Del Veronese Igt,44,$93.67
+264,"Soup - Campbells, Lentil",83,$20.26
+265,Bread - Triangle White,38,$13.71
+266,Corn - On The Cob,1,$24.40
+267,Broom And Brush Rack Black,27,$52.79
+268,Sea Bass - Whole,60,$10.07
+269,Bar Special K,7,$51.35
+270,Crush - Cream Soda,31,$38.79
+271,Flower - Potmums,50,$1.01
+272,Muffin Carrot - Individual,32,$34.25
+273,Bread - Mini Hamburger Bun,33,$79.36
+274,Wine - Rosso Toscano Igt,99,$29.03
+275,Crackers - Melba Toast,100,$78.59
+276,Scallops - U - 10,88,$99.85
+277,Scallops - U - 10,54,$83.21
+278,Cake - Mini Potato Pancake,84,$22.24
+279,Ice Cream - Life Savers,78,$16.88
+280,Salt - Table,33,$25.96
+281,Mushrooms - Honey,71,$64.91
+282,Potatoes - Peeled,63,$28.61
+283,Sauce - Caesar Dressing,90,$74.79
+284,Beef Ground Medium,66,$44.69
+285,Anchovy Fillets,4,$67.27
+286,"Ice - Clear, 300 Lb For Carving",25,$42.08
+287,Lumpfish Black,71,$66.62
+288,Pomegranates,46,$39.38
+289,Beef Striploin Aaa,11,$19.49
+290,Sprouts - Brussel,10,$16.42
+291,Pork - Liver,85,$68.75
+292,Napkin Colour,94,$36.90
+293,Wine - Jackson Triggs Okonagan,19,$53.78
+294,Baking Powder,61,$49.64
+295,Crackers - Graham,84,$44.30
+296,Glass - Juice Clear 5oz 55005,43,$16.30
+297,Vaccum Bag 10x13,33,$44.20
+298,"Water - Spring Water, 355 Ml",14,$22.93
+299,Molasses - Fancy,81,$29.30
+300,Broom - Angled,66,$83.49
+301,Chocolate - Liqueur Cups With Foil,82,$2.24
+302,Cheese Cheddar Processed,70,$58.00
+303,Cheese - Pont Couvert,100,$26.10
+304,"Chicken - Wings, Tip Off",26,$31.13
+305,Shrimp - 100 / 200 Cold Water,75,$76.56
+306,Mackerel Whole Fresh,60,$36.63
+307,Cakes Assorted,6,$49.95
+308,Wine - Sicilia Igt Nero Avola,20,$29.49
+309,Potato - Sweet,54,$81.00
+310,Sauerkraut,53,$15.31
+311,Cookies Cereal Nut,4,$33.58
+312,Ham - Procutinni,19,$20.79
+313,Appetizer - Smoked Salmon / Dill,20,$18.16
+314,"Wine - Red, Mouton Cadet",48,$55.07
+315,Lamb - Rack,68,$49.81
+316,Mahi Mahi,58,$61.58
+317,Tea - Camomele,34,$60.06
+318,"Beef - Baby, Liver",26,$15.00
+319,Aromat Spice / Seasoning,23,$33.03
+320,Syrup - Monin - Passion Fruit,36,$34.64
+321,Truffle - Whole Black Peeled,8,$90.54
+322,"Beans - Black Bean, Dry",100,$45.77
+323,"Pork - Back, Short Cut, Boneless",10,$83.91
+324,Dehydrated Kelp Kombo,9,$0.00
+325,Coffee - Almond Amaretto,10,$60.95
+326,Olives - Morracan Dired,21,$61.52
+327,Tea - Herbal I Love Lemon,68,$3.18
+328,Table Cloth 62x120 White,65,$60.39
+329,Yeast Dry - Fleischman,55,$93.98
+330,Bamboo Shoots - Sliced,70,$86.00
+331,Sauce - Alfredo,72,$95.68
+332,Roe - White Fish,55,$18.18
+333,Vaccum Bag - 14x20,60,$55.76
+334,Tomatoes,31,$67.86
+335,Eggs - Extra Large,76,$49.63
+336,Apricots Fresh,39,$2.28
+337,Wine - Saint Emilion Calvet,5,$36.49
+338,Marzipan 50/50,57,$26.82
+339,Ecolab - Hand Soap Form Antibac,25,$77.00
+340,"Juice - Clam, 46 Oz",84,$17.45
+341,Soup - Chicken And Wild Rice,79,$68.94
+342,"Wine - Red, Marechal Foch",98,$89.98
+343,Lamb - Shanks,59,$68.40
+344,Island Oasis - Pina Colada,79,$2.85
+345,Carbonated Water - Wildberry,18,$74.63
+346,Cookies - Fortune,75,$6.45
+347,Jameson - Irish Whiskey,32,$47.84
+348,Huck White Towels,3,$86.00
+349,Garbage Bags - Black,37,$14.54
+350,Banana,8,$82.03
+351,Mustard Prepared,14,$71.85
+352,Beef - Ox Tongue,15,$35.67
+353,Shark - Loin,44,$32.77
+354,Table Cloth 90x90 Colour,1,$46.53
+355,Beer - Fruli,44,$22.20
+356,Trueblue - Blueberry,54,$91.12
+357,Pork Loin Bine - In Frenched,69,$41.83
+358,Chinese Lemon Pork,46,$97.33
+359,Garlic - Peeled,69,$17.43
+360,Sprite - 355 Ml,69,$22.20
+361,"Water - Spring Water, 355 Ml",34,$71.34
+362,Clams - Canned,1,$2.41
+363,Wine - Mondavi Coastal Private,14,$47.53
+364,Tea Peppermint,17,$22.59
+365,Gatorade - Lemon Lime,94,$69.80
+366,Pate Pans Yellow,70,$53.87
+367,Wine - Zonnebloem Pinotage,88,$85.95
+368,Mussels - Frozen,40,$98.35
+369,Broom Handle,29,$81.70
+370,Clams - Canned,82,$81.58
+371,Prunes - Pitted,12,$77.82
+372,Beans - Green,46,$10.90
+373,"Water - Spring Water, 355 Ml",62,$85.19
+374,Beer - Upper Canada Lager,8,$54.20
+375,Oats Large Flake,100,$62.37
+376,Pineapple - Golden,45,$35.50
+377,Hagen Daza - Dk Choocolate,51,$6.10
+378,Filo Dough,4,$25.34
+379,Raspberries - Frozen,44,$77.80
+380,Cake - Mini Potato Pancake,86,$66.79
+381,"Syrup - Golden, Lyles",51,$71.39
+382,Squid U5 - Thailand,91,$62.45
+383,Syrup - Kahlua Chocolate,29,$47.22
+384,Pastrami,33,$76.46
+385,Toamtoes 6x7 Select,6,$91.73
+386,Sponge Cake Mix - Chocolate,60,$97.02
+387,Container Clear 8 Oz,88,$94.55
+388,Pastry - Carrot Muffin - Mini,12,$63.38
+389,Hummus - Spread,33,$58.06
+390,Bread - Wheat Baguette,37,$15.61
+391,Bagel - Everything Presliced,77,$31.29
+392,Clementine,83,$96.90
+393,Sea Bass - Whole,41,$24.74
+394,"Juice - Apple, 341 Ml",13,$99.38
+395,"Veal - Shank, Pieces",67,$61.43
+396,"Pork - Bacon, Double Smoked",15,$47.09
+397,Cheese - Le Cru Du Clocher,54,$57.29
+398,Foil Cont Round,25,$90.17
+399,Grouper - Fresh,40,$17.00
+400,Wine - Blue Nun Qualitatswein,72,$12.90
+401,"Rum - Light, Captain Morgan",29,$35.92
+402,Cranberry Foccacia,37,$39.50
+403,Chinese Foods - Cantonese,91,$24.38
+404,Blueberries - Frozen,5,$99.88
+405,"Soup - Knorr, Country Bean",33,$10.15
+406,"Bread - Dark Rye, Loaf",22,$35.95
+407,Lettuce - California Mix,88,$17.27
+408,Wine - Alsace Gewurztraminer,30,$56.36
+409,Cream - 35%,86,$22.40
+410,Napkin Colour,63,$71.06
+411,Black Currants,12,$70.45
+412,"Beef - Tongue, Cooked",80,$52.53
+413,Pork - Hock And Feet Attached,20,$94.22
+414,Juice - Happy Planet,76,$24.58
+415,Silicone Parch. 16.3x24.3,44,$82.34
+416,Wine - Casillero Del Diablo,87,$66.44
+417,"Syrup - Monin, Irish Cream",7,$70.79
+418,Duck - Breast,63,$56.10
+419,Lemon Balm - Fresh,13,$38.74
+420,"Carrots - Mini, Stem On",71,$8.38
+421,"Pasta - Cannelloni, Sheets, Fresh",39,$57.33
+422,Egg Patty Fried,36,$57.59
+423,Ecolab - Power Fusion,31,$45.03
+424,Wine - Sauvignon Blanc,66,$67.83
+425,Wine - Dubouef Macon - Villages,53,$52.37
+426,Mushroom - Crimini,89,$87.92
+427,Appetizer - Mango Chevre,72,$95.59
+428,Veal - Insides Provini,16,$92.06
+429,Icecream Cone - Areo Chocolate,58,$54.66
+430,Grenadillo,74,$38.57
+431,Rootbeer,6,$52.93
+432,Ice Cream - Super Sandwich,11,$89.99
+433,Cut Wakame - Hanawakaba,87,$72.11
+434,Pepper - Pablano,67,$88.37
+435,Bagel - 12 Grain Preslice,61,$79.81
+436,Tuna - Salad Premix,50,$90.07
+437,"Oil - Truffle, Black",8,$89.42
+438,Rice - Wild,38,$49.09
+439,Lettuce - Romaine,71,$53.99
+440,Muffin - Mix - Mango Sour Cherry,58,$87.41
+441,Pails With Lids,48,$22.75
+442,Berry Brulee,2,$92.28
+443,Paper - Brown Paper Mini Cups,17,$98.91
+444,Mix - Cocktail Strawberry Daiquiri,72,$8.91
+445,Dc - Frozen Momji,77,$64.78
+446,Duck - Whole,82,$84.62
+447,Jameson - Irish Whiskey,28,$49.25
+448,"Soup - Beef, Base Mix",93,$84.00
+449,Flower - Leather Leaf Fern,66,$12.01
+450,Dragon Fruit,99,$64.85
+451,Pastry - Carrot Muffin - Mini,1,$33.41
+452,Scallop - St. Jaques,52,$6.37
+453,Wine - Lamancha Do Crianza,58,$52.42
+454,"Seedlings - Mix, Organic",46,$14.18
+455,Rabbit - Frozen,29,$6.38
+456,Mushroom - Chanterelle Frozen,46,$40.53
+457,Sauce - Demi Glace,65,$94.63
+458,Snapple - Mango Maddness,22,$75.87
+459,Tea - Mint,16,$56.48
+460,Seedlings - Clamshell,26,$34.61
+461,Beets,69,$88.27
+462,Beef - Texas Style Burger,42,$92.97
+463,Cherries - Fresh,41,$28.37
+464,Cups 10oz Trans,89,$76.09
+465,"Syrup - Monin, Irish Cream",59,$98.03
+466,Wine - Pinot Grigio Collavini,27,$14.34
+467,"Chicken - Thigh, Bone In",22,$85.95
+468,Muffin - Mix - Strawberry Rhubarb,31,$62.35
+469,Wine - Two Oceans Cabernet,47,$12.04
+470,Wine - Carmenere Casillero Del,7,$93.78
+471,Bag - Clear 7 Lb,37,$77.16
+472,Cheese - Comtomme,55,$38.13
+473,"Beef - Ox Tongue, Pickled",40,$44.98
+474,Ice Cream - Super Sandwich,65,$56.74
+475,Red Pepper Paste,55,$30.69
+476,"Pork - Ham, Virginia",14,$80.19
+477,Celery Root,97,$39.26
+478,Beer - Blue Light,59,$78.48
+479,"Sauce - Black Current, Dry Mix",94,$33.68
+480,"Beans - Black Bean, Preserved",45,$44.88
+481,Compound - Passion Fruit,46,$54.63
+482,Daikon Radish,72,$67.01
+483,Rabbit - Legs,92,$69.65
+484,Pepper - Green Thai,50,$38.97
+485,Puree - Kiwi,100,$14.78
+486,Mustard - Individual Pkg,12,$79.19
+487,Filling - Mince Meat,58,$40.66
+488,"Iced Tea - Lemon, 340ml",76,$26.80
+489,Syrup - Monin - Blue Curacao,54,$14.32
+490,Chambord Royal,86,$28.35
+491,Guava,68,$49.98
+492,Beets - Pickled,16,$18.08
+493,"Napkin - Dinner, White",17,$8.36
+494,Asparagus - Mexican,13,$50.69
+495,Cheese - Provolone,99,$86.41
+496,Pepper - Orange,4,$7.93
+497,"Lamb - Pieces, Diced",1,$35.88
+498,Wine - Red Oakridge Merlot,100,$70.60
+499,Nantucket Apple Juice,71,$54.84
+500,Juice - Mango,59,$77.40
+501,Cake - Sheet Strawberry,67,$56.62
+502,Sobe - Berry Energy,55,$44.98
+503,Beer - True North Lager,76,$23.41
+504,Figs,26,$79.69
+505,Cleaner - Pine Sol,19,$48.10
+506,Bread - Bistro White,66,$45.94
+507,Bacardi Breezer - Strawberry,4,$4.03
+508,"Pasta - Lasagna, Dry",3,$80.14
+509,Spinach - Baby,94,$60.97
+510,Wine - Prosecco Valdobienne,33,$47.70
+511,Cheese - Grana Padano,54,$12.82
+512,Transfer Sheets,82,$21.17
+513,Vodka - Moskovskaya,79,$53.96
+514,Garlic - Peeled,39,$15.35
+515,Calypso - Strawberry Lemonade,75,$43.29
+516,Mushroom - Portebello,21,$73.19
+517,Kippers - Smoked,84,$98.07
+518,Oil - Olive,86,$2.50
+519,Cookies - Amaretto,70,$1.04
+520,Foil Cont Round,40,$82.04
+521,"C - Plus, Orange",91,$95.41
+522,Soup Knorr Chili With Beans,13,$10.64
+523,Russian Prince,24,$90.86
+524,Beef - Diced,2,$37.19
+525,Sauce - Mint,52,$23.80
+526,Broom And Brush Rack Black,86,$83.13
+527,"Beans - Fava, Canned",7,$75.41
+528,Muffin Mix - Lemon Cranberry,50,$0.84
+529,"Bread - Crumbs, Bulk",93,$82.24
+530,Relish,81,$22.58
+531,Wine - Maipo Valle Cabernet,64,$4.30
+532,Yams,20,$90.22
+533,"Wine - White, Riesling, Henry Of",12,$7.51
+534,Versatainer Nc - 9388,26,$70.22
+535,Container - Hngd Cll Blk 7x7x3,6,$67.51
+536,Chinese Foods - Chicken,74,$21.00
+537,Flour - Masa De Harina Mexican,87,$61.42
+538,Bread - Malt,50,$19.84
+539,The Pop Shoppe Pinapple,86,$77.12
+540,Sage - Rubbed,2,$66.01
+541,Wine - Magnotta - Bel Paese White,92,$47.96
+542,Beef - Salted,83,$84.30
+543,Wine - Vouvray Cuvee Domaine,74,$78.81
+544,Persimmons,37,$83.50
+545,Cheese - Mascarpone,19,$36.02
+546,Lettuce - Treviso,31,$86.80
+547,Sauce - Hoisin,71,$61.75
+548,Pepper - Chili Powder,45,$33.11
+549,Mustard - Seed,92,$2.18
+550,"Thyme - Lemon, Fresh",62,$70.28
+551,"Soup - Knorr, French Onion",70,$22.96
+552,Pork Loin Cutlets,22,$71.95
+553,"Chilli Paste, Ginger Garlic",85,$10.81
+554,Bay Leaf Ground,99,$77.47
+555,Caviar - Salmon,68,$83.41
+556,Island Oasis - Cappucino Mix,96,$70.13
+557,Bols Melon Liqueur,30,$12.69
+558,Garlic - Elephant,45,$23.78
+559,Longos - Assorted Sandwich,13,$26.05
+560,"Fish - Base, Bouillion",34,$61.21
+561,Pepper - Gypsy Pepper,38,$11.47
+562,Anisette - Mcguiness,15,$53.08
+563,Lobster - Tail 6 Oz,93,$41.68
+564,Appetizer - Veg Assortment,63,$57.76
+565,Vegetable - Base,5,$3.57
+566,Cranberries - Fresh,83,$11.98
+567,Pork - Backfat,11,$41.25
+568,Garam Masala Powder,66,$78.43
+569,Wine - Niagara Peninsula Vqa,66,$29.65
+570,Bread Bowl Plain,97,$20.86
+571,Cookie Choc,88,$91.89
+572,Soup - Campbells Mushroom,87,$36.78
+573,Sauce - Caesar Dressing,43,$22.51
+574,"Beef - Ox Tail, Frozen",40,$48.61
+575,Appetizer - Mushroom Tart,18,$36.83
+576,Cheese - Le Cheve Noir,84,$0.76
+577,Pan Grease,62,$45.57
+578,Flour - Cake,20,$4.02
+579,Eggroll,34,$36.30
+580,Wine - Spumante Bambino White,2,$12.26
+581,Crab - Soft Shell,22,$12.05
+582,Wine - Cotes Du Rhone Parallele,90,$26.91
+583,Carroway Seed,67,$40.81
+584,Bay Leaf Fresh,24,$77.95
+585,"Wine - Magnotta - Red, Baco",29,$91.71
+586,"Basil - Primerba, Paste",48,$88.90
+587,Lotus Root,43,$62.14
+588,"Veal - Round, Eye Of",44,$26.96
+589,Table Cloth 62x120 Colour,100,$56.29
+590,Sweet Pea Sprouts,67,$58.58
+591,Wine - Ej Gallo Sierra Valley,52,$81.82
+592,Dawn Professionl Pot And Pan,15,$73.33
+593,"Nut - Walnut, Pieces",5,$61.41
+594,"Chicken - Base, Ultimate",43,$33.44
+595,Lettuce - Radicchio,15,$78.43
+596,Milk - Chocolate 500ml,17,$55.42
+597,Bread - Raisin,2,$82.18
+598,Cleaner - Bleach,35,$18.11
+599,Oven Mitts 17 Inch,10,$47.97
+600,Veal - Provimi Inside,65,$16.08
+601,Swiss Chard - Red,91,$76.63
+602,Broom Handle,12,$87.90
+603,"Roe - Lump Fish, Red",73,$76.84
+604,Tea - Decaf 1 Cup,8,$80.41
+605,Butter Ripple - Phillips,4,$56.30
+606,Cup - Paper 10oz 92959,76,$30.61
+607,Amaretto,21,$72.24
+608,Ginger - Fresh,100,$22.42
+609,Soup - Campbells Chili Veg,83,$17.26
+610,Wine - Dubouef Macon - Villages,2,$99.33
+611,Limes,30,$26.45
+612,Fiddlehead - Frozen,52,$62.16
+613,Pastry - Chocolate Marble Tea,7,$30.84
+614,Arizona - Plum Green Tea,36,$18.01
+615,Jam - Apricot,58,$43.29
+616,Taro Leaves,72,$45.93
+617,"Cake Circle, Paprus",45,$10.53
+618,Crush - Cream Soda,5,$97.98
+619,Wine - Crozes Hermitage E.,75,$79.66
+620,Pumpkin,17,$15.16
+621,"Pepper - Chillies, Crushed",87,$64.64
+622,Lidsoupcont Rp12dn,35,$90.38
+623,Pork - European Side Bacon,34,$52.95
+624,Bandage - Flexible Neon,4,$95.76
+625,"Veal - Inside Round / Top, Lean",4,$99.41
+626,Cheese - Roquefort Pappillon,21,$47.04
+627,Cheese - Goat With Herbs,75,$69.12
+628,Cheese Cheddar Processed,74,$87.59
+629,Vector Energy Bar,89,$65.16
+630,Pate - Peppercorn,34,$10.53
+631,Pastry - Cherry Danish - Mini,66,$16.29
+632,"Crab - Claws, 26 - 30",80,$5.95
+633,Pork - Backfat,6,$69.64
+634,Wine - Peller Estates Late,97,$42.57
+635,"Ranchero - Primerba, Paste",34,$5.05
+636,Onions - Cippolini,98,$82.59
+637,Cheese - Swiss Sliced,28,$46.68
+638,Veal - Provimi Inside,8,$88.41
+639,Tomatoes - Roma,97,$29.00
+640,Gloves - Goldtouch Disposable,35,$39.09
+641,Soupcontfoam16oz 116con,73,$65.96
+642,Vinegar - Rice,97,$93.05
+643,Island Oasis - Strawberry,68,$77.33
+644,Veal - Insides Provini,26,$83.31
+645,Corn Meal,97,$73.66
+646,Cheese - Bakers Cream Cheese,84,$67.12
+647,Veal - Heart,67,$65.85
+648,Dill Weed - Fresh,45,$95.40
+649,"Mushroom - Shitake, Dry",14,$49.72
+650,"Butter - Salted, Micro",5,$28.34
+651,Ginger - Pickled,7,$16.20
+652,Gelatine Leaves - Envelopes,85,$55.61
+653,Petite Baguette,57,$74.71
+654,Lamb Rack - Ontario,57,$94.49
+655,Rappini - Andy Boy,20,$41.62
+656,"Wine - White, Schroder And Schyl",42,$63.13
+657,"Juice - Orange, 341 Ml",84,$55.66
+658,Sole - Iqf,1,$42.34
+659,Lamb - Sausage Casings,8,$24.32
+660,"Asparagus - White, Fresh",98,$20.79
+661,"Pork - Loin, Center Cut",27,$64.43
+662,Truffle - Peelings,72,$16.37
+663,Goat - Whole Cut,34,$32.37
+664,Mayonnaise - Individual Pkg,22,$26.28
+665,"Wine - White, Pelee Island",79,$75.94
+666,Calypso - Black Cherry Lemonade,44,$30.19
+667,Sauce - Salsa,29,$38.80
+668,Peas - Frozen,90,$61.57
+669,Pasta - Orecchiette,24,$73.58
+670,Coffee - Ristretto Coffee Capsule,44,$33.93
+671,Peas Snow,63,$83.67
+672,Wine - Jackson Triggs Okonagan,17,$35.57
+673,Bread - Olive Dinner Roll,83,$32.23
+674,"Bread - Bagels, Mini",5,$74.13
+675,Soup - Campbells Bean Medley,27,$60.29
+676,Peppercorns - Green,80,$36.12
+677,Crackers - Water,4,$60.06
+678,Milk - Homo,64,$77.71
+679,Sterno - Chafing Dish Fuel,88,$43.45
+680,Veal - Bones,9,$57.56
+681,Ecolab - Mikroklene 4/4 L,76,$99.68
+682,"Ice - Clear, 300 Lb For Carving",74,$65.99
+683,Table Cloth 54x72 White,80,$75.50
+684,Bar Bran Honey Nut,48,$28.21
+685,Flavouring - Orange,83,$13.61
+686,Bay Leaf Fresh,84,$29.46
+687,Wasabi Powder,100,$54.30
+688,Icecream Cone - Areo Chocolate,49,$86.57
+689,"Wine - White, Schroder And Schyl",35,$79.33
+690,Carbonated Water - Orange,22,$79.80
+691,Capicola - Hot,50,$34.07
+692,Urban Zen Drinks,83,$6.30
+693,Plate Pie Foil,11,$93.73
+694,Loquat,21,$16.35
+695,Tea - English Breakfast,40,$24.98
+696,Phyllo Dough,51,$56.60
+697,Dasheen,24,$36.48
+698,Nori Sea Weed - Gold Label,64,$44.81
+699,Wine - Sauvignon Blanc,19,$73.54
+700,Juice - Cranberry 284ml,24,$16.30
+701,Pear - Prickly,76,$25.23
+702,Pastrami,29,$43.79
+703,Pastry - French Mini Assorted,46,$18.72
+704,"Syrup - Monin, Amaretta",10,$70.13
+705,Easy Off Oven Cleaner,66,$85.06
+706,Wine - Chablis J Moreau Et Fils,42,$45.93
+707,Chevril,72,$25.19
+708,"Beef - Cooked, Corned",92,$62.97
+709,Tart - Butter Plain Squares,83,$43.55
+710,Sauce - Soy Low Sodium - 3.87l,93,$66.15
+711,Ecolab - Hand Soap Form Antibac,20,$5.50
+712,Pears - Bosc,49,$46.92
+713,"Syrup - Monin, Amaretta",43,$1.56
+714,Beef - Ground Lean Fresh,34,$22.70
+715,Onions - Red,52,$68.29
+716,Turkey - Oven Roast Breast,43,$33.05
+717,Southern Comfort,12,$1.41
+718,Beer - Molson Excel,29,$55.05
+719,Pate - Peppercorn,96,$18.37
+720,"Tuna - Canned, Flaked, Light",25,$78.27
+721,Soup - Campbells Chicken,70,$52.97
+722,"Cod - Salted, Boneless",69,$90.90
+723,Triple Sec - Mcguinness,91,$37.64
+724,Table Cloth 62x114 White,65,$71.37
+725,Nacho Chips,47,$92.72
+726,Pie Box - Cello Window 2.5,78,$36.81
+727,Foie Gras,80,$30.59
+728,Muskox - French Rack,21,$12.34
+729,Beef - Diced,53,$15.17
+730,"Salmon - Whole, 4 - 6 Pounds",52,$48.72
+731,Chinese Foods - Cantonese,8,$60.44
+732,Pork - Caul Fat,29,$69.21
+733,Cheese - Comte,9,$55.66
+734,"Pepper - White, Whole",32,$44.38
+735,Versatainer Nc - 8288,68,$5.17
+736,"Mushroom - Trumpet, Dry",13,$73.81
+737,Veal - Sweetbread,90,$36.17
+738,"Seedlings - Mix, Organic",42,$38.57
+739,Bandage - Flexible Neon,19,$64.08
+740,Peas - Frozen,40,$73.61
+741,Cheese - Pont Couvert,88,$7.98
+742,Veal - Loin,27,$49.66
+743,"Zucchini - Mini, Green",60,$29.98
+744,Onions - Cippolini,71,$62.38
+745,"Pepsi - Diet, 355 Ml",45,$87.30
+746,Daves Island Stinger,41,$14.91
+747,Cheese - Gouda Smoked,60,$18.76
+748,Ice Cream Bar - Drumstick,69,$30.67
+749,Mix - Cappucino Cocktail,1,$13.13
+750,Lobster - Tail 6 Oz,14,$30.34
+751,Sage - Fresh,14,$35.73
+752,Chickhen - Chicken Phyllo,22,$95.00
+753,Sauce - Hp,1,$17.04
+754,"Cherries - Maraschino,jar",29,$28.50
+755,"Sauce - Soya, Light",29,$92.25
+756,"Sauce - Bernaise, Mix",67,$19.01
+757,French Kiss Vanilla,42,$15.82
+758,Blueberries,23,$37.14
+759,Sage - Rubbed,1,$7.78
+760,Wine - Sogrape Mateus Rose,81,$47.62
+761,Appetizer - Lobster Phyllo Roll,55,$33.99
+762,"Lid - 10,12,16 Oz",11,$22.22
+763,Bag Stand,34,$84.85
+764,Wine - Fume Blanc Fetzer,69,$49.15
+765,Radish,51,$64.46
+766,Cocoa Powder - Natural,86,$79.28
+767,Cheese - Stilton,34,$0.52
+768,Soup - Campbells Asian Noodle,17,$50.09
+769,Wine - Riesling Alsace Ac 2001,59,$96.33
+770,Rice - Basmati,90,$10.89
+771,"Trout - Rainbow, Fresh",66,$48.60
+772,Coffee - French Vanilla Frothy,46,$22.42
+773,Creme De Banane - Marie,54,$25.08
+774,"Pasta - Lasagne, Fresh",51,$73.08
+775,Magnotta Bel Paese Red,83,$66.26
+776,Apple - Royal Gala,73,$70.09
+777,Clam Nectar,69,$40.74
+778,Sage Ground Wiberg,54,$61.15
+779,Lettuce - Arugula,13,$85.76
+780,Sugar - Palm,15,$82.56
+781,Apple - Macintosh,22,$51.94
+782,"Ecolab - Orange Frc, Cleaner",61,$88.48
+783,Tomatoes Tear Drop Yellow,8,$76.03
+784,Barley - Pearl,82,$64.33
+785,Wine - Penfolds Koonuga Hill,15,$3.66
+786,Parsley - Dried,6,$12.25
+787,"Soup - Campbells, Classic Chix",40,$27.15
+788,Versatainer Nc - 888,36,$21.38
+789,Beef - Prime Rib Aaa,13,$87.48
+790,Coffee Swiss Choc Almond,63,$19.61
+791,Containter - 3oz Microwave Rect.,24,$8.45
+792,Mushroom Morel Fresh,50,$0.13
+793,Cheese Cheddar Processed,93,$90.30
+794,"Nut - Pecan, Halves",81,$68.96
+795,Coffee - Ristretto Coffee Capsule,63,$74.24
+796,Lettuce - Boston Bib,90,$84.46
+797,Orange Roughy 4/6 Oz,91,$13.15
+798,Beans - French,10,$32.83
+799,Bagel - Everything Presliced,79,$51.36
+800,Sauce - Soy Low Sodium - 3.87l,49,$10.69
+801,Rhubarb,70,$43.85
+802,Lid - 3oz Med Rec,65,$22.44
+803,Beef - Shank,51,$44.16
+804,Vector Energy Bar,22,$15.85
+805,Beef - Bresaola,65,$5.44
+806,Capon - Whole,60,$13.54
+807,Nantucket - 518ml,32,$40.61
+808,Cabbage Roll,98,$30.22
+809,Parsley - Dried,75,$17.30
+810,Wine - Prosecco Valdobiaddene,94,$63.76
+811,Pepsi - 600ml,38,$84.69
+812,Cloves - Ground,93,$71.89
+813,Chervil - Fresh,45,$55.70
+814,Breadfruit,4,$44.11
+815,Beer - Guiness,24,$5.76
+816,Cookie - Oatmeal,12,$17.70
+817,Crackers - Trio,63,$75.47
+818,Wine - Casablanca Valley,88,$69.80
+819,Mousse - Passion Fruit,23,$43.28
+820,Pastry - French Mini Assorted,17,$20.23
+821,Easy Off Oven Cleaner,98,$28.08
+822,Wine - Ice Wine,90,$93.57
+823,Table Cloth 91x91 Colour,19,$42.47
+824,Gelatine Powder,85,$10.79
+825,Halibut - Steaks,45,$88.90
+826,"Chicken - Leg, Fresh",95,$68.01
+827,Carbonated Water - Raspberry,91,$9.81
+828,Wine - Rosso Del Veronese Igt,81,$89.76
+829,"Tart Shells - Barquettes, Savory",1,$86.73
+830,Wine - Zonnebloem Pinotage,26,$70.25
+831,Pastry - Butterscotch Baked,69,$8.15
+832,Bagelers - Cinn / Brown,94,$60.16
+833,Spice - Onion Powder Granulated,89,$14.52
+834,Bacardi Raspberry,44,$100.00
+835,"Mustard - Dry, Powder",87,$87.07
+836,Extract Vanilla Pure,73,$2.23
+837,Table Cloth 62x114 White,87,$59.88
+838,Pears - Bartlett,8,$27.22
+839,Flower - Commercial Bronze,30,$70.49
+840,Flax Seed,17,$54.21
+841,"Pepper - White, Whole",5,$37.68
+842,Plasticforkblack,51,$76.13
+843,Vol Au Vents,60,$92.44
+844,"Chicken - Thigh, Bone In",47,$41.74
+845,Red Currants,68,$18.12
+846,Bananas,30,$72.01
+847,Oil - Margarine,49,$71.58
+848,Cheese - Stilton,99,$16.29
+849,"Split Peas - Yellow, Dry",85,$77.36
+850,"Pasta - Gnocchi, Potato",33,$62.04
+851,Wine - Penfolds Koonuga Hill,6,$47.39
+852,Pork - Kidney,87,$35.31
+853,Tomatoes - Orange,56,$56.40
+854,Ketchup - Tomato,96,$39.56
+855,Sesame Seed,49,$58.70
+856,"Pasta - Fett Alfredo, Single Serve",11,$93.64
+857,Potatoes - Peeled,29,$60.19
+858,Magnotta - Bel Paese White,79,$51.01
+859,Fond - Neutral,42,$82.02
+860,Soup Campbells Split Pea And Ham,11,$79.27
+861,Papadam,61,$15.94
+862,Sugar - Crumb,47,$3.15
+863,"Pasta - Spaghetti, Dry",56,$60.10
+864,Bag - Clear 7 Lb,38,$89.60
+865,Cabbage Roll,32,$57.85
+866,Jam - Apricot,56,$42.97
+867,Pasta - Orecchiette,25,$26.04
+868,"Wine - White, Chardonnay",30,$54.48
+869,Peas Snow,98,$17.96
+870,"Pork - Loin, Center Cut",21,$28.50
+871,Bread - Hot Dog Buns,28,$53.31
+872,Sponge Cake Mix - Chocolate,58,$97.85
+873,Eggwhite Frozen,9,$79.05
+874,Lychee,97,$95.93
+875,Capers - Ox Eye Daisy,75,$95.89
+876,Lettuce - Sea / Sea Asparagus,85,$52.99
+877,Cup - Translucent 7 Oz Clear,49,$88.05
+878,"Soup - Cream Of Broccoli, Dry",51,$23.36
+879,Beans - Green,42,$8.14
+880,"Flour - Bran, Red",83,$65.07
+881,Sunflower Seed Raw,100,$44.58
+882,Puree - Strawberry,38,$95.76
+883,Ice Cream - Super Sandwich,61,$2.25
+884,Bread - Olive Dinner Roll,1,$6.53
+885,Cheese - Camembert,27,$45.94
+886,Tamarind Paste,27,$87.13
+887,Duck - Fat,72,$66.16
+888,Parasol Pick Stir Stick,92,$88.63
+889,"Wine - Red, Wolf Blass, Yellow",75,$93.54
+890,Evaporated Milk - Skim,55,$51.36
+891,Eggplant - Asian,45,$78.95
+892,Thyme - Fresh,5,$49.90
+893,Milk - Chocolate 250 Ml,18,$82.96
+894,Pepper - Roasted Red,87,$21.14
+895,Cassis,52,$55.82
+896,Mushroom - Portebello,39,$19.27
+897,Wine - Duboeuf Beaujolais,55,$14.27
+898,Crackers - Melba Toast,99,$30.38
+899,"Doilies - 10, Paper",10,$77.83
+900,Thermometer Digital,81,$33.31
+901,Banana,100,$40.84
+902,Beans - Fava Fresh,70,$72.55
+903,Mustard - Seed,67,$92.15
+904,Duck - Breast,95,$54.99
+905,"Wine - White, Riesling, Henry Of",96,$93.50
+906,Garam Masala Powder,46,$18.18
+907,Juice Peach Nectar,12,$38.01
+908,Potatoes - Parissienne,42,$60.25
+909,Tea - Jasmin Green,54,$7.65
+910,Ecolab - Solid Fusion,97,$94.67
+911,Lychee - Canned,53,$24.06
+912,Spaghetti Squash,28,$32.09
+913,"Jam - Strawberry, 20 Ml Jar",76,$51.16
+914,Sprouts - Pea,49,$37.88
+915,Mushroom - Porcini Frozen,3,$61.80
+916,Truffle Paste,54,$68.67
+917,Bread - Dark Rye,22,$80.44
+918,Milk - Buttermilk,84,$39.03
+919,Pepper Squash,38,$80.24
+920,Wine - Ej Gallo Sonoma,10,$41.93
+921,Rice - Wild,62,$23.94
+922,Chocolate Bar - Oh Henry,71,$7.91
+923,Coffee Cup 8oz 5338cd,20,$39.71
+924,"Nut - Pecan, Halves",68,$25.97
+925,"Pepper - Paprika, Hungarian",38,$49.77
+926,Wasabi Paste,79,$57.15
+927,"Nut - Almond, Blanched, Sliced",56,$84.78
+928,Onions - Green,33,$61.35
+929,Icecream - Dibs,92,$21.72
+930,Rice - Jasmine Sented,63,$49.33
+931,Pepper - Cayenne,49,$37.03
+932,Teriyaki Sauce,25,$70.35
+933,Waffle Stix,21,$73.90
+934,Chocolate - Chips Compound,80,$65.04
+935,"Mushroom - Trumpet, Dry",22,$72.67
+936,Wine - Valpolicella Masi,4,$45.70
+937,"Salmon - Smoked, Sliced",12,$77.25
+938,"Veal - Insides, Grains",1,$81.44
+939,"Wine - Red, Gallo, Merlot",51,$68.13
+940,"Doilies - 7, Paper",33,$33.60
+941,"Salmon - Smoked, Sliced",20,$70.23
+942,Wine - Chenin Blanc K.w.v.,66,$26.76
+943,Foil - Round Foil,54,$96.31
+944,Apricots Fresh,18,$72.02
+945,"Pasta - Lasagna Noodle, Frozen",67,$20.97
+946,Spinach - Frozen,84,$85.95
+947,Irish Cream - Butterscotch,51,$5.70
+948,"Soup - Campbells, Classic Chix",90,$31.84
+949,"Soda Water - Club Soda, 355 Ml",24,$19.11
+950,Pate - Liver,79,$39.49
+951,Boogies,63,$41.54
+952,Grapefruit - White,23,$75.25
+953,Crackers - Graham,23,$47.00
+954,Bar - Sweet And Salty Chocolate,34,$36.27
+955,Tomatoes - Orange,57,$0.86
+956,Broccoli - Fresh,9,$82.07
+957,Mousse - Banana Chocolate,36,$54.87
+958,Beef - Short Loin,86,$28.69
+959,Appetizer - Tarragon Chicken,81,$6.35
+960,"Cod - Salted, Boneless",7,$77.34
+961,Yogurt - Plain,21,$21.76
+962,Cookies - Amaretto,90,$34.36
+963,Blackberries,64,$34.00
+964,Dome Lid Clear P92008h,83,$34.75
+965,Pastry - Baked Scones - Mini,59,$52.67
+966,"Napkin - Cocktail,beige 2 - Ply",90,$44.21
+967,Seedlings - Clamshell,92,$7.81
+968,Tea - Orange Pekoe,11,$17.99
+969,Wine La Vielle Ferme Cote Du,92,$5.71
+970,Beef - Inside Round,100,$30.45
+971,Mint - Fresh,31,$93.18
+972,Beef - Ground Lean Fresh,68,$71.89
+973,Piping - Bags Quizna,64,$99.95
+974,Bread Sour Rolls,3,$44.52
+975,Steel Wool,47,$37.73
+976,Hinge W Undercut,35,$28.98
+977,Sambuca Cream,36,$88.89
+978,Bread Base - Toscano,24,$58.11
+979,Wooden Mop Handle,48,$21.92
+980,"Chilli Paste, Hot Sambal Oelek",10,$94.87
+981,Wine - Balbach Riverside,62,$94.48
+982,Bagelers - Cinn / Brown,9,$10.92
+983,The Pop Shoppe - Lime Rickey,22,$65.90
+984,"Bread - Crumbs, Bulk",52,$85.25
+985,Cleaner - Lime Away,88,$56.29
+986,"Sprite, Diet - 355ml",32,$20.15
+987,Soup - Cream Of Broccoli,44,$81.91
+988,"Wine - Magnotta - Red, Baco",56,$21.38
+989,"Pepper - Black, Crushed",63,$34.41
+990,Eggplant - Baby,52,$23.85
+991,Soup - Campbells Tomato Ravioli,37,$35.80
+992,Paper Towel Touchless,8,$17.41
+993,Water - Perrier,33,$88.88
+994,Pepper - Cubanelle,52,$56.49
+995,Water - Aquafina Vitamin,60,$57.73
+996,Cheese - Perron Cheddar,71,$70.91
+997,Steam Pan - Half Size Deep,48,$75.70
+998,Bread - French Baquette,27,$59.54
+999,Milk - Condensed,41,$30.57
+1000,"Water - Spring Water, 355 Ml",64,$54.35
